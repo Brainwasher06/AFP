@@ -1,1 +1,99 @@
-Test
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Parcours fabuleux de YCH</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 7em;
+      animation: blink 1s infinite;
+      text-shadow: 0 0 20px #ffea00, 0 0 40px #ffea00;
+      margin: 0;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    h2 {
+      margin-top: 20px;
+      font-size: 2.5em;
+      color: #ffd700;
+      text-shadow: 0 0 10px #000;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 20px auto;
+      font-size: 1.3em;
+      line-height: 1.6;
+    }
+
+    .timeline {
+      margin-top: 40px;
+      width: 80%;
+      max-width: 900px;
+      text-align: left;
+    }
+
+    .event {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-left: 5px solid #ffd700;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+
+    .event h3 {
+      margin: 0;
+      font-size: 1.6em;
+      color: #ffea00;
+    }
+
+    .event p {
+      margin: 8px 0 0;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>YCH</h1>
+  <h2>Le parcours fabuleux de YCH</h2>
+  <p>Voici l’histoire incroyable d’un personnage hors du commun, dont la persévérance et les exploits ont marqué tous ceux qui l’ont croisé.</p>
+  
+  <div class="timeline">
+    <div class="event">
+      <h3>Les débuts</h3>
+      <p>YCH commence son aventure avec une énergie débordante et un rêve immense.</p>
+    </div>
+    <div class="event">
+      <h3>L’ascension</h3>
+      <p>Grâce à du travail acharné et une détermination sans faille, YCH franchit chaque obstacle.</p>
+    </div>
+    <div class="event">
+      <h3>La reconnaissance</h3>
+      <p>Ses exploits finissent par inspirer une multitude de personnes à travers le monde.</p>
+    </div>
+    <div class="event">
+      <h3>L’héritage</h3>
+      <p>Le nom de YCH reste gravé comme symbole de courage et de réussite éclatante.</p>
+    </div>
+  </div>
+</body>
+</html>
